@@ -1,9 +1,10 @@
 import React from 'react'
+import PropsPage from './PAGES/PropsPage'
 
 function App() {
   return (
     <div>
-      Hello World!
+      <PropsPage/>
     </div>
   )
 }
